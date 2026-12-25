@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ResiGateNode" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/gate_accent</item>
+        <item name="colorPrimaryDark">@color/gate_bg</item>
+        <item name="colorAccent">@color/gate_accent</item>
+        <item name="android:windowBackground">@color/gate_bg</item>
+        <item name="android:statusBarColor">@color/gate_bg</item>
+        <item name="android:navigationBarColor">@color/gate_bg</item>
+    </style>
+</resources>
